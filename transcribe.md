@@ -4,7 +4,11 @@
 ```
 ffmpeg -i `<video file name>` -vn -c:a copy output.m4a
 
-ffmpeg -i '2026-11-30 15-02-58.mkv' -vn -c:a copy output.m4a
+ffmpeg -i '2026-11-30 15-02-58.mkv' -vn -c:a copy 2nd_meeting_paul.m4a
+
+cd whisper-diarization/ 
+
+python diarize.py -a /mnt/c/Users/billr/Videos/Captures/2nd_meeting_paul.m4a --whisper-model large-v3-turbo
 ```
 
 ```bash
