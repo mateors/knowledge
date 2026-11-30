@@ -1,5 +1,12 @@
 # How to transcribe meeting audio into text. (using local model)
 
+## How do i extract audio from video file using ffmpeg?
+```
+ffmpeg -i `<video file name>` -vn -c:a copy output.m4a
+
+ffmpeg -i '2026-11-30 15-02-58.mkv' -vn -c:a copy output.m4a
+```
+
 ```bash
 wsl -d ubuntu-22.04 -u root
 cd /mnt/c/Users/billr/Videos/Captures
