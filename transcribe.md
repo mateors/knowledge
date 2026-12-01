@@ -21,6 +21,11 @@ pip install -c constraints.txt -r requirements.txt
 python diarize.py -a /mnt/c/Users/billr/Videos/Captures/output.m4a --whisper-model large-v3-turbo
 ```
 
+### Some issues are fixed by adding the `--no-stem` flag at the end of the command.
+```
+export LD_LIBRARY_PATH=$(python -c "import nvidia.cudnn, os; print(os.path.dirname(nvidia.cudnn.__file__) + '/lib')"):$LD_LIBRARY_PATH
+python diarize.py -a /mnt/c/Users/billr/Videos/Captures/meetings/third/2nd_meeting_paul.m4a --whisper-model large-v3-turbo --no-stem
+```
 
 ## Learning Resources
 * https://github.com/openai/whisper
