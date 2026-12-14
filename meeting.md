@@ -1,9 +1,3 @@
-Got it—thank you for clarifying! *(And that also confirms that Zarif’s references at 53:10 and 80:44 were to **Mostain Bhai**, not Mohsin Bhai.)*
-
-Here is the updated, ready-to-share **Minutes of Meeting (MoM)** with your name (**Mostain**) and today’s date (**December 14, 2026**), formatted cleanly so you can copy and email it directly to Ridhi and Zarif:
-
----
-
 # Minutes of Meeting (MoM)
 
 **Meeting Title:** Monthly Progress Review, Product Roadmap & Strategy Sync  
